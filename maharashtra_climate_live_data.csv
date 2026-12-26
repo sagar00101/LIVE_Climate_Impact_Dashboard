@@ -1284,3 +1284,8 @@ timestamp,state,city,zone,temperature_celsius,humidity_percent,wind_speed_kmh,pm
 2026-12-26 05:21:49,Maharashtra,Nagpur,Vidarbha,24.4,51,4.6,67.3,70.5,69
 2026-12-26 05:21:49,Maharashtra,Nashik,North Maharashtra,24.5,54,3.3,73.6,79.2,72
 2026-12-26 05:21:49,Maharashtra,Chhatrapati Sambhajinagar,Marathwada,25.1,36,8.0,30.4,32.5,49
+2026-12-26 12:44:11,Maharashtra,Mumbai,Coastal,24.7,58,15.3,42.4,46.2,56
+2026-12-26 12:44:11,Maharashtra,Pune,Western Plateau,27.3,46,12.6,40.6,43.3,81
+2026-12-26 12:44:11,Maharashtra,Nagpur,Vidarbha,25.4,49,6.5,55.5,58.6,63
+2026-12-26 12:44:11,Maharashtra,Nashik,North Maharashtra,24.9,47,10.1,58.1,60.5,75
+2026-12-26 12:44:11,Maharashtra,Chhatrapati Sambhajinagar,Marathwada,26.0,42,4.1,28.3,30.6,48
